@@ -4,7 +4,9 @@
 
 📍 Vitória – ES
 💼 Atualmente: **Engenheiro de Software e IA na FINDES / Instituto SENAI (ISTEO)**
+
 🎓 Bacharel em Sistemas de Informação
+
 🎓 Pós-graduação em Inteligência Artificial e Machine Learning
 
 ---
@@ -82,7 +84,7 @@ Tenho perfil multidisciplinar, experiência nos setores público e privado e par
 
 - **Torre IA SESI SENAI**: desenvolvimento e validação operacional de infraestrutura HPC e IA no SENAI/FINDES, com cluster de alto desempenho, modelos generativos via vLLM em Kubernetes, benchmarks AIPerf e arquitetura de Central Cognitiva para orquestração de cargas de IA/HPC (2026, em andamento)
 - **Plataforma inteligente para anomalias industriais**: solução de IA com Machine Learning para estimar prazos de reavaliação de anomalias em inspeções industriais e calcular o indicador de risco perigômetro, com modelos disponibilizados por API e rastreamento de experimentos (2025, em andamento)
-
+- **Plataforma inteligente integrada com visão computacional** treinamento e refinamento de modelos de visão para plataforma integrada com processamento de imagens no contexto de segurança do trabalho.
 ---
 
 ## 🎤 Palestras, workshops e comunidade
