@@ -4,8 +4,8 @@
 
 📍 Vitória – ES
 💼 Atualmente: **Engenheiro de Software e IA na FINDES / Instituto SENAI (ISTEO)**
-🎓 Bacharel em Sistemas de Informação (Multivix)
-🎓 Pós-graduação em Inteligência Artificial e Machine Learning (Multivix, 400h)
+🎓 Bacharel em Sistemas de Informação
+🎓 Pós-graduação em Inteligência Artificial e Machine Learning
 
 ---
 
@@ -66,7 +66,6 @@ Tenho perfil multidisciplinar, experiência nos setores público e privado e par
 ---
 
 ## 🤖 Inteligência Artificial
-
 - Infraestrutura de HPC e IA: clusters de alto desempenho, **vLLM** em **Kubernetes** e benchmarks de performance (**NVIDIA AIPerf**)
 - Desenvolvimento de APIs utilizando **MCP (Model Context Protocol)**
 - Integração de **LLMs (local e cloud)** com aplicações web
@@ -98,9 +97,11 @@ Tenho perfil multidisciplinar, experiência nos setores público e privado e par
 ## 📚 Estou aprendendo atualmente
 
 - 🔹 **Aprofundamento em Inteligência Artificial e Machine Learning**
-- 🔹 Arquiteturas avançadas com **LLMs e sistemas RAG**
-- 🔹 Observabilidade e monitoramento com **Elastic Stack (APM, Logs e Metrics)**
+- 🔹 Arquiteturas avançadas com **LLMs e sistemas de memória complexos**
+- 🔹 Fine-Tuning de modelos generativos
+- 🔹 Observabilidade e monitoramento de sistemas com IA
 - 🔹 Boas práticas de **DevSecOps**
+- 🔹 Gerenciamento de Finops em sistemas de IA
 - 🔹 Arquitetura de software escalável e cloud-native
 
 ---
